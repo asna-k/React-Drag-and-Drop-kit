@@ -1,0 +1,48 @@
+/* .container {
+  display: flex;
+  gap: 10px;
+}
+
+.input {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  background-color: #2563eb;
+  color: white;
+} */
+
+.container {
+  display: flex;
+  gap: 10px;
+}
+
+.input {
+  background-color: #33494f;
+  border: 2px solid #374151;
+  border-radius: 10px;
+  padding: 10px;
+  color: #f9fafb;
+}
+
+.input::placeholder {
+  color: #9ca3af;
+}
+
+.button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  background-color: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #2563eb;
+}
